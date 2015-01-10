@@ -1,7 +1,8 @@
 Personal repository for Godot related stuff  
   
 # Tutorials  
-Some tutorials created most likely by me...
+Some tutorials created most likely by me...  
+  
 ### Collision Tutorial  
 
 * ~~[Static, Kinematic and Area2D ( with demo )](tut_simple collision)~~  
