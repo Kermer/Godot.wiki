@@ -13,4 +13,4 @@ Some tutorials created most likely by me...
   
 # Demos  
   
-* [Simple Collisios](https://drive.google.com/open?id=0Bz_8S_euQkQVUk92VDRKQTByTzA&authuser=0) (completed tutorial)
+* [Simple Collisions](https://drive.google.com/open?id=0Bz_8S_euQkQVUk92VDRKQTByTzA&authuser=0) (completed tutorial)
