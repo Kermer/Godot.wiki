@@ -1,4 +1,5 @@
 # Simple GUI Collisions
+### TUTORIAL NOT FINISHED YET!
 In this tutorial I want to show you how [StaticBody2D](https://github.com/okamstudio/godot/wiki/class_staticbody2d), [KinematicBody2D](https://github.com/okamstudio/godot/wiki/class_kinematicbody2d) and [Area2D](https://github.com/okamstudio/godot/wiki/class_area2d) interact and collide with eachother.  
 You may treat this tutorial as shorter version of official [Physics & Collision (2D)](https://github.com/okamstudio/godot/wiki/tutorial_physics_2d) and [Kinematic Character (2D)](https://github.com/okamstudio/godot/wiki/tutorial_kinematic_char) tutorials.  
 This tutorial isn't going to cover [RigidBody2D](https://github.com/okamstudio/godot/wiki/class_rigidbody2d) functionality.
