@@ -9,7 +9,7 @@ Some tutorials created most likely by me...
   
 ### Networking Tutorial  
 * [Connection ( TCP )](tut_connection)  
-* ~~[Simple data transfer ( TCP )](tut_data transfer)~~  
+* ~~[Data transfer ( TCP )](tut_data transfer)~~  
   
 # Demos  
   
