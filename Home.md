@@ -1,7 +1,7 @@
 Personal repository for Godot related stuff  
   
 # Tutorials  
-**[Official Godot tutorials](https://github.com/okamstudio/godot/wiki)**  
+**[Official Godot tutorials](https://github.com/okamstudio/godot/wiki#tutorials)**  
   
 And here some tutorials created most likely by me...  
   
