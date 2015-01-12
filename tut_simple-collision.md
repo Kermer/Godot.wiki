@@ -30,8 +30,8 @@ Kinematic bodies are special types of bodies that are meant to be user-controlle
 * best for controlled characters.  
 
 ### Area2D  
-Area2D is mostly used to check if any other body (Kinematic or Rigid) has entered or exited it's region ( CollisionShape ).  
-It can also override physics (gravity etc.) for bodies inside it. It's mostly usefull for RigidBody.  
+Area2D is mostly used to check if any other body (Kinematic or Rigid) has entered or exited its region ( CollisionShape ).  
+It can also override physics (gravity etc.) for bodies inside it. This function is mostly useful for RigidBody.  
 
 ### RigidBody2D  
 Physics oriented CollisionObject. Doesn't contain direct movement functions, yet it can move via applying impulses and different forces to it. Most advanced of all Collision Objects.  
