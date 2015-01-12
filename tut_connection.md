@@ -3,7 +3,7 @@ When creating a game it's good idea to think a while if you want game to be sing
   
 When you decide to change connection type of your game in the middle of your project you'll need to rewrite **ALL** your code! So take (some) time thinking about this.  
   
-If you still want to make game using network you're welcome to read this tutorial...  
+If you still want to make game which will use network you're welcome to read this tutorial...  
   
 ## Server  
   
@@ -21,7 +21,7 @@ and then we pick which port we want to listen:
 ````python
 	server.listen( port ) # 3560
 ````  
-If `server.listen` returns something else than 0 that means there was some error, most likely something else on your PC is using this port. To avoid creating server to which people can't connect you should change this line to this code:
+If `server.listen` returns something else than 0 that means there was some error, most likely something else on your PC is using this port. To avoid creating server to which people can't connect you should change that line to this code:
 ````python
 	if server.listen( port ) == 0:
 		debug.add_text( "Server started on port "+str(port) ); debug.newline()
@@ -35,7 +35,7 @@ Next part is handling connection:
 func _process( delta ):
 	if server.is_connection_available(): # check if someone's trying to connect
 		var client = server.take_connection() # accept connection
-		connection.append( client ) # we need to save him somewhere, that's why we have our Array
+		connection.append( client ) # we need to store him somewhere, that's why we created our Array
 		peerstream.append( PacketPeerStream.new() ) # make new data transfer object for him
 		debug.add_text( "Client has connected!" ); debug.newline()
 ````  
@@ -43,12 +43,12 @@ And handling client disconnect:
 ````python
 func _process( delta ):
 # [ ... previous code ... ]
-		for client in connection:
-			if !client.is_connected(): # NOT connected
-				debug.add_text("Client disconnected"); debug.newline()
-				var index = connection.find( client )
-				connection.remove( index ) # remove his connection
-				peerstream.remove( index ) # remove his data transfer
+	for client in connection:
+		if !client.is_connected(): # NOT connected
+			debug.add_text("Client disconnected"); debug.newline()
+			var index = connection.find( client )
+			connection.remove( index ) # remove his connection
+			peerstream.remove( index ) # remove his data transfer
 ````  
   
   
