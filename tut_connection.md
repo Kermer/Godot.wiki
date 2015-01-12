@@ -9,7 +9,7 @@ If you still want to make game which will use network you're welcome to read thi
   
 At first I need you to download [pre-configured scene](https://drive.google.com/open?id=0Bz_8S_euQkQVZGxHbjkwOTdLSVk&authuser=0) so we can save some time creating nodes and focus on the code.  
   
-Done downloading? Lets open it. I've made 3 scenes: `main_scene` (is here to load other two), `server` and `client`. For server and client I've added node "Debug" for printing on your screen instead of debug window.  
+Done downloading? Lets open it. I've made 3 scenes: `main_scene` (is here to load other two), `server` and `client`. For server and client I've added node "Debug" for printing in "game" window instead of debug window.  
   
 We will start with opening `server.gd` script, first thing we want to do is creating our server object:  
 ````python
