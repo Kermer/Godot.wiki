@@ -16,8 +16,8 @@ Some people prefer to make _client as client.scn_ and _server as server.scn with
   
 ## Modifying last tutorial  
 _We'll add posibility to send messages for [last tutorial](https://github.com/Kermer/Godot/wiki/tut_connection) ( [link to completed tutorial](https://drive.google.com/open?id=0Bz_8S_euQkQVY1Z1cFhkT1F0RlE&authuser=0) ).  
-You can skip this if you want since I'm going to show something more useful when creating games._
-
+[You can skip this if you want since I'm going to show something more useful when creating games.](tut_data transfer#gaming-needs_
+  
 ***
 What do we want to do:  
 1. Client sends message  
