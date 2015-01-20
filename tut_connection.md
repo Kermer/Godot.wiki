@@ -124,7 +124,7 @@ Now export and run again and see if disconnecting displays correctly.
 ### PacketPeerStream  
 We used [PacketPeerStream](https://github.com/okamstudio/godot/wiki/class_packetpeerstream) here to let know if opposite site of link disconnected, but it have much more important job - it's most commonly used for receiving and sending data via network.  
   
-I'll say more about `PacketPeerStream` and data transfering in my ~~[Data Transfer ( TCP )](tut_data transfer)~~ tutorial.  
+I'll say more about `PacketPeerStream` and data transfering in my [Data Transfer ( TCP )](tut_data transfer) tutorial.  
   
 ### Downloads  
   
