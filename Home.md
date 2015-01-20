@@ -11,7 +11,7 @@ And here some tutorials created most likely by me...
   
 ### Networking Tutorial  
 * [Connection ( TCP )](tut_connection)  
-* ~~[Data transfer ( TCP )](tut_data transfer)~~   
+* [Data transfer ( TCP )](tut_data transfer)   
   
 # Demos  
   
