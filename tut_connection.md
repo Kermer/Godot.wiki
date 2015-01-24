@@ -37,6 +37,7 @@ func _process( delta ):
 		var client = server.take_connection() # accept connection
 		connection.append( client ) # we need to store him somewhere, that's why we created our Array
 		peerstream.append( PacketPeerStream.new() ) # make new data transfer object for him
+		peerstream.set_stream_peer( client ) # bind that peer stream to new client
 		debug.add_text( "Client has connected!" ); debug.newline()
 ````  
 And handling client disconnect:
