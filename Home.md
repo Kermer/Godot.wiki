@@ -7,7 +7,7 @@ And here some tutorials created most likely by me...
   
 ### Collision Tutorial  
 
-* [Static, Kinematic and Area2D ( with demo )](tut_simple collision)  
+* [Static, Kinematic and Area2D](tut_simple collision)  
   
 ### Networking Tutorial  
 * [Connection ( TCP )](tut_connection)  
