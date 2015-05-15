@@ -5,9 +5,9 @@ It's best way to send data. You create `PacketPeerStream` object, bind connectio
 Simple as that.  
   
 ## Few things worth remembering  
-The most important thing is knowing what are you going to receive - will it be integer, string, or maybe array of some data?  
-From my personal experience I can say you'll be mostly using arrays, because you can send data like player name, position, rotation in 1 packet.  
-If you're going to send more of different data you might wanna reserve 1 or few first elements of data/array for sending command (so receiver can know what you're sending). Examples:  
+The most important thing is knowing what are you going to receive - will it be an integer, string, or maybe an array of some data?  
+From my personal experience, you'll be mostly using arrays, because you can send multiple data attributes, such as  player name, position and rotation, in 1 packet.  
+If you're going to send more of different data you might want to reserve 1 or few first elements of data/array for sending command (so receiver can know what you're sending). Examples:  
 `var data = [ PLAYER_DATA, player.name, player.pos.x, player.pos.y ]`  
 `var data = [ MAP_SIZE, map.size.x, map.size.y ]`  
 After reading first element of array receiver can decide what to do next.  
