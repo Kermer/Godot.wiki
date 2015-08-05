@@ -48,7 +48,7 @@ c.set_radius(20)
 var b = RectangleShape2D.new()
 b.set_extents(Vector2(20,10))
 ````  
-Have in mind that CollisionShape2D cannot be accessed as node via code. If you really need to get your shape you can use `get_shape( shape_index )` function, it'll return Shape2D object.  
+Have in mind that CollisionShape2D cannot be accessed as node through code (get_node won't work). If you really need to get your shape you can use `get_shape( shape_index )` function, it'll return Shape2D object.  
 
 ### CollisionPolygon2D
 It works the same as CollisionShape2D, but instead of picking one of shapes you can draw your own.  
