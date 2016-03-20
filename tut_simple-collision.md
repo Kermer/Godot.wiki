@@ -1,7 +1,7 @@
 # Simple GUI Collisions
-In this tutorial I want to show you how [StaticBody2D](https://github.com/okamstudio/godot/wiki/class_staticbody2d), [KinematicBody2D](https://github.com/okamstudio/godot/wiki/class_kinematicbody2d) and [Area2D](https://github.com/okamstudio/godot/wiki/class_area2d) interact and collide with eachother.  
-You may treat this tutorial as shorter version of official [Physics & Collision (2D)](https://github.com/okamstudio/godot/wiki/tutorial_physics_2d) and [Kinematic Character (2D)](https://github.com/okamstudio/godot/wiki/tutorial_kinematic_char) tutorials.  
-This tutorial isn't going to cover [RigidBody2D](https://github.com/okamstudio/godot/wiki/class_rigidbody2d) functionality.  
+In this tutorial I want to show you how [StaticBody2D](http://docs.godotengine.org/en/latest/classes/class_staticbody2d.html), [KinematicBody2D](http://docs.godotengine.org/en/latest/classes/class_kinematicbody2d.html) and [Area2D](http://docs.godotengine.org/en/latest/classes/class_area2d.html) interact and collide with eachother.  
+You may treat this tutorial as shorter version of official [Physics & Collision (2D) and Kinematic Character (2D)](http://docs.godotengine.org/en/latest/tutorials/2d/_2d_physics.html) tutorials.  
+This tutorial isn't going to cover [RigidBody2D](http://docs.godotengine.org/en/latest/classes/class_rigidbody2d.html) functionality.  
 I assume that you have some (general) knowledge about GDScript, creating scenes and nodes.  
 You can download completed tutorial at the bottom of this site.  
   
@@ -38,7 +38,7 @@ Physics oriented CollisionObject. Doesn't contain direct movement functions, yet
 NOT IMPLEMENTED IN THIS TUTORIAL  
 
 ### CollisionShape2D
-[CollisionShape2D](https://github.com/okamstudio/godot/wiki/tutorial_physics_2d#shapes) is required for any CollisionObject to work (to check for collisions). Every CollisionObject can have multiple Shapes which can be created either via GUI editor - as a child of CollisionObject or via code, f.e.:
+[CollisionShape2D](http://docs.godotengine.org/en/latest/tutorials/2d/physics_introduction.html#shapes) is required for any CollisionObject to work (to check for collisions). Every CollisionObject can have multiple Shapes which can be created either via GUI editor - as a child of CollisionObject or via code, f.e.:
 ````python
 #create a circle
 var c = CircleShape2D.new()
