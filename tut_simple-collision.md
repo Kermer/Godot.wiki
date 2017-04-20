@@ -150,7 +150,7 @@ func _on_Area2D_body_enter( body ):
 	print("Entered Area2D with body ", body)
 func _on_Area2D_body_exit( body ):
 	print("Exited Area2D with body ", body)
-```  
+````
   
 Now run your scene and test collisions!  
   
